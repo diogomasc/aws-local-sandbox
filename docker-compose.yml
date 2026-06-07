@@ -1,0 +1,13 @@
+services:
+  localstack:
+    image: localstack/localstack:4.4.0
+    container_name: aws-localstack
+    ports:
+      - "4566:4566"
+    environment:
+      - DEBUG=0
+    volumes:
+      - localstack_data:/var/lib/localstack
+
+volumes:
+  localstack_data:
